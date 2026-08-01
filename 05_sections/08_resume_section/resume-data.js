@@ -21,6 +21,6 @@ const resume = {
 
     preview:"resume_preview.png",
 
-    pdf:"../../04_downloads/01_resume/Dhammadeep_Gajbhiye_DataAnalyst_Resume.pdf"
+    pdf:"../../04_downloads/01_resume/Dhammadeep_DataAnalyst_Resume.pdf"
 
 };
