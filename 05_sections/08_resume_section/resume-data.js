@@ -19,7 +19,7 @@ const resume = {
     description:
         "ATS-optimized resume highlighting my internships, projects, certifications and technical expertise in Power BI, SQL, Python, Excel and Data Analytics.",
 
-    preview:"resume_preview.png",
+    preview:"Dhammadeep_Resume.png",
 
     pdf:"../../04_downloads/01_resume/Dhammadeep_DataAnalyst_Resume.pdf"
 
