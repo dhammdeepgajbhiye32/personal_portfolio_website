@@ -169,3 +169,21 @@ card.style.transform=
 `translate(${x}px,${y}px)`;
 
 });
+
+const emailLink = document.getElementById("emailLink");
+
+if (emailLink) {
+
+    emailLink.addEventListener("click", () => {
+
+        navigator.clipboard.writeText("dhammdeepgajbhiye32@gmail.com");
+
+        const icon = emailLink.querySelector("i");
+
+        icon.className = "fa-solid fa-check";
+
+        setTimeout(() => icon.className = "fa-solid fa-envelope", 1500);
+
+    });
+    
+}
